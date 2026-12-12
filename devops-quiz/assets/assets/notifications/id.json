@@ -1,0 +1,260 @@
+{
+  "channel": {
+    "name": "Pemberitahuan Kuis Harian",
+    "description": "Kuis harian dan pengingat beruntun"
+  },
+  "dailyMessages": [
+    {
+      "title": "🚀 Siap untuk Kuis Hari Ini?",
+      "body": "Jawab pertanyaan DevOps hari ini dan kembangkan keterampilan Anda!"
+    },
+    {
+      "title": "🏆 Jaga Streak Anda Tetap Hidup!",
+      "body": "Selesaikan kuis hari ini dan lanjutkan kemenangan beruntun Anda!"
+    },
+    {
+      "title": "💡 Pelajari Sesuatu yang Baru",
+      "body": "Temukan konsep DevOps baru hari ini."
+    },
+    {
+      "title": "⚡ Pertajam Keterampilan DevOps Anda",
+      "body": "Latih beberapa pertanyaan dan tingkatkan pengetahuan Anda."
+    },
+    {
+      "title": "🎯 Tantangan Harian Menanti",
+      "body": "Pertanyaan DevOps hari ini sudah siap untuk Anda."
+    },
+    {
+      "title": "🔥 Dapatkan Lebih Banyak Poin",
+      "body": "Setiap jawaban yang benar membawa Anda lebih dekat ke puncak!"
+    },
+    {
+      "title": "📚 Latihan Menjadi Sempurna",
+      "body": "Tingkatkan keterampilan Docker, Kubernetes dan Linux Anda."
+    },
+    {
+      "title": "🐧 Linux Tantangan",
+      "body": "Siap menguji pengetahuan Linux Anda hari ini?"
+    },
+    {
+      "title": "🐳 Docker Waktu!",
+      "body": "Mulai pelajari kontainer perangkat lunak lewat satu pertanyaan sederhana."
+    },
+    {
+      "title": "☸ Kubernetes Latihan",
+      "body": "Bisakah kamu menjawab pertanyaan Kubernetes hari ini?"
+    },
+    {
+      "title": "⚙️ Terraform Tantangan",
+      "body": "Tingkatkan keahlian mengelola infrastruktur melalui kode (Infrastructure as Code)."
+    },
+    {
+      "title": "☁️ Keterampilan komputasi awan itu penting",
+      "body": "Terus tingkatkan pengetahuan komputasi awan Anda hari ini."
+    },
+    {
+      "title": "🎉 Prestasi Baru Menanti",
+      "body": "Selesaikan kuis hari ini dan buka pencapaian baru."
+    },
+    {
+      "title": "💯 Bisakah Anda Mencetak Nilai Penuh?",
+      "body": "Terima tantangan hari ini dan bidik skor sempurna."
+    },
+    {
+      "title": "🚀 Menjadi Pakar DevOps",
+      "body": "Satu kuis setiap hari membangun keahlian nyata."
+    },
+    {
+      "title": "🧠 Pelajari Satu Hal Baru",
+      "body": "Kuis hari ini dapat mengajarkan Anda sesuatu yang berharga."
+    },
+    {
+      "title": "🏅 Naiki Papan Peringkat",
+      "body": "Dapatkan poin dan mendekat ke puncak."
+    },
+    {
+      "title": "📖 Latihan DevOps Harian",
+      "body": "Beberapa pertanyaan hari ini dapat membuat perbedaan besar."
+    },
+    {
+      "title": "⚙️ Otomatisasi Dimulai Di Sini",
+      "body": "Tingkatkan pengetahuan otomatisasi DevOps Anda sekarang."
+    },
+    {
+      "title": "🌐 Komputasi awan dan DevOps Quiz",
+      "body": "Siap untuk putaran pembelajaran berikutnya?"
+    },
+    {
+      "title": "🚀 Terus Berkembang",
+      "body": "Konsistensi adalah cara tercepat untuk menguasai DevOps."
+    },
+    {
+      "title": "🎓 Pemeriksaan Pengetahuan",
+      "body": "Lihat seberapa banyak yang telah Anda pelajari dengan kuis hari ini."
+    },
+    {
+      "title": "💪 Membangun Keterampilan yang Lebih Baik",
+      "body": "Selesaikan kuis hari ini dan terus tingkatkan."
+    },
+    {
+      "title": "📈 Kemajuan Kecil Setiap Hari",
+      "body": "Berlatihlah hari ini dan jadilah lebih baik dari kemarin."
+    },
+    {
+      "title": "⭐ Siap menghadapi Tantangan Lain?",
+      "body": "Kuis DevOps Anda berikutnya sedang menunggu!"
+    }
+  ],
+  "system": {
+    "updateTitle": "🚀 Pembaruan baru tersedia",
+    "updateBody": "DevOps Quiz {version} tersedia di Google Play. Perbarui sekarang!",
+    "testTitle": "DevOps Quiz",
+    "testBody": "Pemberitahuan Test",
+    "scheduledTestTitle": "Pemberitahuan Tes",
+    "scheduledTestBody": "Pemberitahuan ini akan muncul setelah 30 detik.",
+    "streakTitle": "🔥 Pukulanmu dalam bahaya",
+    "streakBody": "Buka DevOps Quiz sebelum hari berakhir agar rekor Anda tetap hidup."
+  },
+  "inApp": {
+    "whats_new_v1107": {
+      "title": "DevOps Quiz 1.10.7",
+      "message": "Jelajahi perpindahan akun, masuk lewat logo, tema terjadwal, giliran otomatis, dan perbaikan papan Jigsaw.",
+      "action": "Lihat yang baru"
+    },
+    "appUpdate": {
+      "title": "Pembaruan baru tersedia: v{version} 🚀",
+      "message": "Versi baru DevOps Quiz tersedia di Google Play dengan fitur dan penyempurnaan baru.",
+      "action": "Perbarui sekarang"
+    },
+    "rateApp": {
+      "title": "Menikmati DevOps Quiz? ⭐",
+      "message": "Nilai kami di Google Play. Masukan Anda membantu pelajar lain menemukan aplikasi tersebut.",
+      "action": "Nilai Sekarang"
+    },
+    "certificate": {
+      "title": "Sertifikat yang Diperoleh: {category} 🎓",
+      "message": "Anda menyelesaikan setiap set {category}. Lihat dan unduh sertifikat Anda.",
+      "action": "Lihat Sertifikat"
+    },
+    "dailyRewardCollected": {
+      "title": "Hadiah Harian Dikumpulkan!",
+      "messageWithPoints": "Anda menerima {points} poin dari bonus login harian hari ini.",
+      "message": "Anda telah mengumpulkan bonus login harian hari ini."
+    },
+    "dailyRewardAvailable": {
+      "title": "Hadiah Harian Tersedia!",
+      "message": "Buka DevOps Quiz hari ini dan kumpulkan bonus login harian Anda hingga 1000 poin.",
+      "action": "Klaim Hadiah"
+    },
+    "daily_quiz_v1": {
+      "title": "Kuis Harian Siap! 📅",
+      "message": "Selesaikan kuis harian hari ini untuk mendapatkan poin bonus dan menjaga rekor Anda tetap hidup!",
+      "action": "Mainkan Sekarang"
+    },
+    "whats_new_v1102": {
+      "title": "Pembaruan DevOps Quiz Baru ✨",
+      "message": "Jelajahi ikon kategori animasi, ikuti kemajuan pribadi Anda, dan lihat dengan tepat berapa banyak poin login harian yang Anda kumpulkan.",
+      "action": "Jelajahi Kategori"
+    },
+    "spot_difference_v1": {
+      "title": "Game Baru: Temukan Perbedaannya! 🔎",
+      "message": "Temukan lima perubahan dalam adegan ilustrasi asli di 10 level. Selesaikan level untuk membuka level berikutnya.",
+      "action": "Mainkan Sekarang"
+    },
+    "whats_new_v1106": {
+      "title": "DevOps Quiz 1.10.6",
+      "message": "Jelajahi layar sambutan hari raya, ikon Android musiman, bendera hari nasional, dan level teka-teki baru.",
+      "action": "Lihat Yang Baru"
+    },
+    "whats_new_v1104": {
+      "title": "Yang Baru di DevOps Quiz 1.10.3 ✨",
+      "message": "Lihat game terbaru, tema Otomatis harian, pengaturan suara, dan perayaan sadar negara.",
+      "action": "Lihat Yang Baru"
+    },
+    "auto_themes_v1": {
+      "title": "Tema Otomatis Harian Telah Hadir! 🎨",
+      "message": "Buka kunci Solar Flare pada 75.000 poin atau aktifkan Otomatis untuk memutar tema yang tidak terkunci setiap hari.",
+      "action": "Jelajahi Tema"
+    },
+    "game_sounds_v1": {
+      "title": "Game Efek Suara 🔊",
+      "message": "Games sekarang memberikan umpan balik audio untuk tindakan dan jawaban. Kelola saklar suara global di Pengaturan.",
+      "action": "Buka Pengaturan"
+    },
+    "regional_festivals_v1": {
+      "title": "Selamat Datang Perayaan Ikuti Wilayah Anda 🌍",
+      "message": "Pilih negara di Selamat Datang untuk melihat festival regional, termasuk Diwali kandil dan diyas yang diperbarui."
+    },
+    "board_games_v2": {
+      "title": "Mode dan Level Baru untuk Permainan Papan 🎲",
+      "message": "Connect Four sekarang menawarkan mode bot dan dua pemain. Snake and Ladders sekarang memiliki 20 level yang dapat dipilih, dan pergerakan Ludo lebih jelas.",
+      "action": "Mainkan Game"
+    },
+    "certificates_v1": {
+      "title": "Dapatkan Sertifikat! 🎓",
+      "message": "Selesaikan semua 5 set kategori apa pun untuk membuka kunci sertifikat yang dapat Anda unduh dan bagikan.",
+      "action": "Lihat Kemajuan"
+    },
+    "new_sets_v1": {
+      "title": "New Set 5 di Setiap Kategori 📚",
+      "message": "Semua 21 kategori kini menyertakan rangkaian pertanyaan baru yang kelima.",
+      "action": "Mulai Belajar"
+    },
+    "board_games_v1": {
+      "title": "Permainan Papan Klasik Telah Hadir! 🎲",
+      "message": "Mainkan Tic-Tac-Toe melawan komputer, tantang teman di Connect Four, atau balapan tiga bot di Ludo.",
+      "action": "Mainkan Sekarang"
+    },
+    "daily_quiz_all_v1": {
+      "title": "Kuis Harian Mencakup Setiap Kategori 📅",
+      "message": "Setiap kuis harian sekarang menggabungkan pertanyaan dari 21 kategori. Bisakah Anda mendapat skor 100%?",
+      "action": "Mainkan Kuis Harian"
+    },
+    "themes_v2": {
+      "title": "5 Tema Baru 🎨",
+      "message": "Sakura, Sunset, Coffee, Aurora dan Matrix kini tersedia untuk dibuka.",
+      "action": "Jelajahi Tema"
+    },
+    "languages_v1": {
+      "title": "10 Bahasa Baru 🌍",
+      "message": "DevOps Quiz sekarang bisa berbahasa Spanyol, Prancis, Jerman, Portugis, Arab, Indonesia, Rusia, Jepang, China, dan Bengali.",
+      "action": "Ganti Bahasa"
+    },
+    "milestones_v1": {
+      "title": "Tonggak Pencapaian Baru 🏅",
+      "message": "Buka hadiah baru untuk kuis, poin, kuis harian, set selesai, dan sertifikat.",
+      "action": "Lihat Tonggak Pencapaian"
+    },
+    "scripting_category_v1": {
+      "title": "Kategori Baru: Penulisan Skrip! 📜",
+      "message": "Berlatihlah Bash, Python, Perl, PowerShell, JavaScript, dan Ruby dengan set kuis penulisan skrip baru kami.",
+      "action": "Jelajahi"
+    },
+    "games_feature_v1": {
+      "title": "Game Keterampilan Baru Tersedia! 🎮",
+      "message": "Mainkan Memory Match, Word Guess, dan Higher or Lower untuk mendapatkan poin bonus.",
+      "action": "Mainkan Sekarang"
+    },
+    "lucky_slots_v1": {
+      "title": "Coba Slot Keberuntungan! 🎰",
+      "message": "Putar dan menangkan antara 10 dan 999 poin.",
+      "action": "Mainkan Sekarang"
+    }
+  },
+  "screen": {
+    "title": "Pemberitahuan",
+    "readAll": "Baca Semua",
+    "allRead": "Semua notifikasi terbaca.",
+    "rewardAlreadyClaimed": "Hadiah hari ini telah diklaim.",
+    "openError": "Tidak dapat membuka notifikasi: {error}",
+    "stayUpdated": "Tetap Diperbarui",
+    "unreadOne": "{count} notifikasi belum dibaca",
+    "unreadMany": "{count} notifikasi yang belum dibaca",
+    "caughtUp": "Kalian Semua Tertangkap!",
+    "emptyMessage": "Pembaruan aplikasi, fitur, permainan, dan hadiah baru akan muncul di sini.",
+    "markAsRead": "Tandai sudah dibaca",
+    "today": "Hari ini",
+    "yesterday": "Kemarin",
+    "daysAgo": "{count} hari yang lalu"
+  }
+}

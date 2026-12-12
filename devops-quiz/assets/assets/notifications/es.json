@@ -1,0 +1,260 @@
+{
+  "channel": {
+    "name": "Notificaciones diarias de cuestionarios",
+    "description": "Recordatorios diarios de pruebas y rachas"
+  },
+  "dailyMessages": [
+    {
+      "title": "🚀 ¿Listo para el cuestionario de hoy?",
+      "body": "¡Responda las preguntas DevOps de hoy y desarrolle sus habilidades!"
+    },
+    {
+      "title": "🏆 ¡Mantén viva tu racha!",
+      "body": "¡Completa el cuestionario de hoy y continúa tu racha ganadora!"
+    },
+    {
+      "title": "💡 Aprende algo nuevo",
+      "body": "Descubra hoy un nuevo concepto DevOps."
+    },
+    {
+      "title": "⚡ Mejora tus habilidades DevOps",
+      "body": "Practica algunas preguntas y mejora tus conocimientos."
+    },
+    {
+      "title": "🎯 El desafío diario te espera",
+      "body": "Las preguntas DevOps de hoy están listas para ti."
+    },
+    {
+      "title": "🔥 Gana más puntos",
+      "body": "¡Cada respuesta correcta te acerca a la cima!"
+    },
+    {
+      "title": "📚 La práctica hace la perfección",
+      "body": "Mejora tus habilidades Docker, Kubernetes y Linux."
+    },
+    {
+      "title": "🐧 Desafío Linux",
+      "body": "¿Listo para poner a prueba tus conocimientos de Linux hoy?"
+    },
+    {
+      "title": "🐳 Docker ¡Hora!",
+      "body": "Empieza a aprender sobre contenedores de software con una pregunta sencilla."
+    },
+    {
+      "title": "☸ Kubernetes Práctica",
+      "body": "¿Puedes responder las preguntas Kubernetes de hoy?"
+    },
+    {
+      "title": "⚙️ Terraform Desafío",
+      "body": "Desarrolla tus conocimientos de infraestructura como código (Infrastructure as Code)."
+    },
+    {
+      "title": "☁️ Las habilidades en la nube importan",
+      "body": "Sigue mejorando tus conocimientos de computación en la nube hoy."
+    },
+    {
+      "title": "🎉 Te espera un nuevo logro",
+      "body": "Completa el cuestionario de hoy y desbloquea nuevos logros."
+    },
+    {
+      "title": "💯 ¿Puedes obtener la máxima puntuación?",
+      "body": "Acepta el desafío de hoy y busca una puntuación perfecta."
+    },
+    {
+      "title": "🚀 Conviértete en un experto DevOps",
+      "body": "Un cuestionario cada día genera experiencia real."
+    },
+    {
+      "title": "🧠 Aprenda algo nuevo",
+      "body": "El cuestionario de hoy podría enseñarte algo valioso."
+    },
+    {
+      "title": "🏅 Sube en la clasificación",
+      "body": "Gana puntos y acércate a la cima."
+    },
+    {
+      "title": "📖 Práctica diaria DevOps",
+      "body": "Unas pocas preguntas hoy pueden marcar una gran diferencia."
+    },
+    {
+      "title": "⚙️ La automatización comienza aquí",
+      "body": "Mejore sus conocimientos de automatización DevOps hoy."
+    },
+    {
+      "title": "🌐 Computación en la nube y DevOps Quiz",
+      "body": "¿Listo para otra ronda de aprendizaje?"
+    },
+    {
+      "title": "🚀 Sigue creciendo",
+      "body": "La coherencia es la forma más rápida de dominar DevOps."
+    },
+    {
+      "title": "🎓 Verificación de conocimientos",
+      "body": "Mira cuánto has aprendido con el cuestionario de hoy."
+    },
+    {
+      "title": "💪 Desarrolla mejores habilidades",
+      "body": "Completa el cuestionario de hoy y sigue mejorando."
+    },
+    {
+      "title": "📈 Pequeños avances cada día",
+      "body": "Practica hoy y sé mejor que ayer."
+    },
+    {
+      "title": "⭐ ¿Listo para otro desafío?",
+      "body": "¡Tu próxima prueba DevOps te está esperando!"
+    }
+  ],
+  "system": {
+    "updateTitle": "🚀 Nueva actualización disponible",
+    "updateBody": "DevOps Quiz {version} está disponible en Google Play. ¡Actualiza ahora!",
+    "testTitle": "DevOps Quiz",
+    "testBody": "Notificación de prueba",
+    "scheduledTestTitle": "Notificación de prueba",
+    "scheduledTestBody": "Esta notificación debería aparecer después de 30 segundos.",
+    "streakTitle": "🔥 Tu racha está en riesgo",
+    "streakBody": "Abre DevOps Quiz antes de que termine el día para mantener viva tu racha."
+  },
+  "inApp": {
+    "whats_new_v1107": {
+      "title": "DevOps Quiz 1.10.7",
+      "message": "Descubre el cambio de cuenta, el inicio por icono, los temas programados, los turnos automáticos y las correcciones del rompecabezas.",
+      "action": "Ver novedades"
+    },
+    "appUpdate": {
+      "title": "Nueva actualización disponible: v{version} 🚀",
+      "message": "Una nueva versión de DevOps Quiz está disponible en Google Play con nuevas funciones y mejoras.",
+      "action": "Actualizar ahora"
+    },
+    "rateApp": {
+      "title": "¿Estás disfrutando de DevOps Quiz? ⭐",
+      "message": "Califícanos en Google Play. Sus comentarios ayudan a otros estudiantes a encontrar la aplicación.",
+      "action": "Rate Now"
+    },
+    "certificate": {
+      "title": "Certificado obtenido: {category} 🎓",
+      "message": "Completaste cada serie {category}. Vea y descargue su certificado.",
+      "action": "Ver Certificados"
+    },
+    "dailyRewardCollected": {
+      "title": "¡Recompensa diaria recolectada!",
+      "messageWithPoints": "Recibiste {points} puntos del bono de inicio de sesión diario de hoy.",
+      "message": "Has cobrado el bono de inicio de sesión diario de hoy."
+    },
+    "dailyRewardAvailable": {
+      "title": "¡Recompensa diaria disponible!",
+      "message": "Abra DevOps Quiz hoy y obtenga su bono de inicio de sesión diario de hasta 1000 puntos.",
+      "action": "Reclamar recompensa"
+    },
+    "daily_quiz_v1": {
+      "title": "¡El cuestionario diario está listo! 📅",
+      "message": "¡Completa el cuestionario diario de hoy para ganar puntos de bonificación y mantener viva tu racha!",
+      "action": "Jugar ahora"
+    },
+    "whats_new_v1102": {
+      "title": "Una nueva actualización DevOps Quiz ✨",
+      "message": "Explore íconos de categorías animados, siga su progreso personal y vea exactamente cuántos puntos de inicio de sesión diarios acumuló.",
+      "action": "Explorar categorías"
+    },
+    "spot_difference_v1": {
+      "title": "Nuevo juego: ¡Encuentra las diferencias! 🔎",
+      "message": "Encuentra cinco cambios en escenas ilustradas originales en 10 niveles. Completa un nivel para desbloquear el siguiente.",
+      "action": "Jugar ahora"
+    },
+    "whats_new_v1106": {
+      "title": "DevOps Quiz 1.10.6",
+      "message": "Descubre pantallas de bienvenida festivas, iconos de Android de temporada, banderas nacionales y nuevos niveles de puzles.",
+      "action": "Ver novedades"
+    },
+    "whats_new_v1104": {
+      "title": "Novedades de DevOps Quiz 1.10.3 ✨",
+      "message": "Vea los últimos juegos, temas automáticos diarios, configuraciones de sonido y celebraciones nacionales.",
+      "action": "Ver novedades"
+    },
+    "auto_themes_v1": {
+      "title": "¡Los temas automáticos diarios están aquí! 🎨",
+      "message": "Desbloquea Solar Flare con 75 000 puntos o activa Auto para rotar entre tus temas desbloqueados todos los días.",
+      "action": "Explorar temas"
+    },
+    "game_sounds_v1": {
+      "title": "Efectos de sonido del juego 🔊",
+      "message": "Games ahora brinda comentarios de audio para acciones y respuestas. Administre el cambio de sonido global en Configuración.",
+      "action": "Abrir configuración"
+    },
+    "regional_festivals_v1": {
+      "title": "Celebraciones de Bienvenida Sigue tu Región 🌍",
+      "message": "Elija un país en Bienvenido para ver festivales regionales, incluidos un renovado Diwali kandil y diyas."
+    },
+    "board_games_v2": {
+      "title": "Nuevos Modos y Niveles para Juegos de Mesa 🎲",
+      "message": "Connect Four ahora ofrece modos bot y para dos jugadores. Snake and Ladders ahora tiene 20 niveles seleccionables y los movimientos de Ludo son más claros.",
+      "action": "Jugar juegos"
+    },
+    "certificates_v1": {
+      "title": "¡Obtenga certificados! 🎓",
+      "message": "Termine los 5 conjuntos de cualquier categoría para desbloquear un certificado que puede descargar y compartir.",
+      "action": "Ver progreso"
+    },
+    "new_sets_v1": {
+      "title": "Nuevo conjunto 5 en cada categoría 📚",
+      "message": "Las 21 categorías ahora incluyen un nuevo quinto conjunto de preguntas.",
+      "action": "Comenzar a aprender"
+    },
+    "board_games_v1": {
+      "title": "¡Los juegos de mesa clásicos ya están aquí! 🎲",
+      "message": "Juega Tic-Tac-Toe contra la computadora, desafía a un amigo en Connect Four o compite con tres robots en Ludo.",
+      "action": "Jugar ahora"
+    },
+    "daily_quiz_all_v1": {
+      "title": "El cuestionario diario cubre todas las categorías 📅",
+      "message": "Cada cuestionario diario ahora combina preguntas de las 21 categorías. ¿Puedes anotar el 100%?",
+      "action": "Jugar cuestionario diario"
+    },
+    "themes_v2": {
+      "title": "5 Nuevos temas 🎨",
+      "message": "Sakura, Sunset, Coffee, Aurora y Matrix ahora están disponibles para desbloquear.",
+      "action": "Temas de navegación"
+    },
+    "languages_v1": {
+      "title": "10 Nuevos idiomas 🌍",
+      "message": "DevOps Quiz ahora habla español, francés, alemán, portugués, árabe, indonesio, ruso, japonés, chino y bengalí.",
+      "action": "Cambiar idioma"
+    },
+    "milestones_v1": {
+      "title": "Nuevos hitos 🏅",
+      "message": "Uenbloquee nuevas recompensas por pruebas, puntos, pruebas diarias, conjuntos terminados y certificados.",
+      "action": "Ver hitos"
+    },
+    "scripting_category_v1": {
+      "title": "Nueva categoría: ¡Secuencias de comandos! 📜",
+      "message": "Practique Bash, Python, Perl, PowerShell, JavaScript y Ruby con nuestros nuevos conjuntos de pruebas de secuencias de comandos.",
+      "action": "Explorar"
+    },
+    "games_feature_v1": {
+      "title": "¡Nuevos juegos de habilidad disponibles! 🎮",
+      "message": "Juega Memory Match, Word Guess y Higher or Lower para ganar puntos de bonificación.",
+      "action": "Jugar ahora"
+    },
+    "lucky_slots_v1": {
+      "title": "¡Prueba Lucky Slots! 🎰",
+      "message": "Gira y gana entre 10 y 999 puntos.",
+      "action": "Jugar ahora"
+    }
+  },
+  "screen": {
+    "title": "Notificaciones",
+    "readAll": "Leer todo",
+    "allRead": "Todas las notificaciones leídas.",
+    "rewardAlreadyClaimed": "La recompensa de hoy ya fue reclamada.",
+    "openError": "No se puede abrir la notificación: {error}",
+    "stayUpdated": "Manténgase actualizado",
+    "unreadOne": "{count} notificación no leída",
+    "unreadMany": "{count} notificaciones no leídas",
+    "caughtUp": "¡Están todos atrapados!",
+    "emptyMessage": "Aquí aparecerán nuevas actualizaciones de aplicaciones, funciones, juegos y recompensas.",
+    "markAsRead": "Marcar como leído",
+    "today": "Hoy",
+    "yesterday": "Ayer",
+    "daysAgo": "Hace {count} días"
+  }
+}
